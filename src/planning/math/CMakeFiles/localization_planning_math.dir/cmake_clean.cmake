@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/localization_planning_math.dir/curve1d/cubic_polynomial_curve1d.cc.o"
+  "CMakeFiles/localization_planning_math.dir/curve1d/piecewise_quintic_spiral_path.cc.o"
+  "CMakeFiles/localization_planning_math.dir/curve1d/quartic_polynomial_curve1d.cc.o"
+  "CMakeFiles/localization_planning_math.dir/curve1d/quintic_polynomial_curve1d.cc.o"
+  "CMakeFiles/localization_planning_math.dir/curve1d/quintic_spiral_path.cc.o"
+  "CMakeFiles/localization_planning_math.dir/curve_math.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discrete_points_math.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/B_spline.cpp.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/B_spline_Singleton.cpp.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/cos_theta_ipopt_interface.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/cos_theta_smoother.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/fem_pos_deviation_ipopt_interface.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/fem_pos_deviation_osqp_interface.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/fem_pos_deviation_smoother.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/fem_pos_deviation_sqp_osqp_interface.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/new_osqp_interface.cc.o"
+  "CMakeFiles/localization_planning_math.dir/discretized_points_smoothing/new_smoother.cc.o"
+  "CMakeFiles/localization_planning_math.dir/piecewise_jerk/piecewise_jerk_path_problem.cc.o"
+  "CMakeFiles/localization_planning_math.dir/piecewise_jerk/piecewise_jerk_problem.cc.o"
+  "CMakeFiles/localization_planning_math.dir/piecewise_jerk/piecewise_jerk_speed_problem.cc.o"
+  "CMakeFiles/localization_planning_math.dir/polynomial_xd.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/affine_constraint.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/osqp_spline_1d_solver.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/osqp_spline_2d_solver.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_1d.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_1d_constraint.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_1d_kernel.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_1d_seg.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_1d_solver.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_2d.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_2d_constraint.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_2d_kernel.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_2d_seg.cc.o"
+  "CMakeFiles/localization_planning_math.dir/smoothing_spline/spline_seg_kernel.cc.o"
+  "liblocalization_planning_math.pdb"
+  "liblocalization_planning_math.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/localization_planning_math.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

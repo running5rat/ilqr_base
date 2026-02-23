@@ -1,0 +1,39 @@
+set(FastRTPS_ROOT_DIR /opt/gaea/deps CACHE PATH "Finding FastRTPS")
+
+include(FindPackageHandleStandardArgs)
+
+find_path(FASTRTPS_INCLUDE_DIR include/fastrtps/fastrtps_all.h
+  PATHS ${FastRTPS_ROOT_DIR}
+  NO_DEFAULT_PATH)
+if (FASTRTPS_INCLUDE_DIR)
+    if (IS_DIRECTORY ${FASTRTPS_INCLUDE_DIR}/include)
+        set(FASTRTPS_INCLUDE_DIR ${FASTRTPS_INCLUDE_DIR}/include)
+    endif()
+endif()
+
+find_library(FASTRTPS_LIBRARY NAMES fastrtps
+  PATHS ${FastRTPS_ROOT_DIR}
+  PATH_SUFFIXES lib lib64
+  NO_DEFAULT_PATH)
+
+find_library(FASTCDR_LIBRARY NAMES fastcdr
+  PATHS ${FastRTPS_ROOT_DIR}
+  PATH_SUFFIXES lib lib64
+  NO_DEFAULT_PATH)
+
+find_package_handle_standard_args(FastRTPS DEFAULT_MSG FASTRTPS_INCLUDE_DIR FASTRTPS_LIBRARY)
+
+if(FASTRTPS_FOUND)
+  set(FASTRTPS_INCLUDE_DIRS ${FASTRTPS_INCLUDE_DIR})
+  set(FASTRTPS_LIBRARIES ${FASTRTPS_LIBRARY})
+  list(APPEND FASTRTPS_LIBRARIES ${FASTCDR_LIBRARY})
+  get_filename_component(FASTRTPS_LIBRARY_DIR ${FASTRTPS_LIBRARY} DIRECTORY)
+  list(APPEND FASTRTPS_LIBRARY "/opt/gaea/deps/lib/liblcm.so")
+  list(APPEND FASTRTPS_LIBRARIES "/opt/gaea/deps/lib/liblcm.so")
+  message(STATUS "Found fastrtps  (include: ${FASTRTPS_INCLUDE_DIRS}, library: ${FASTRTPS_LIBRARIES})")
+  mark_as_advanced(FASTRTPS_LIBRARY_DEBUG FASTRTPS_LIBRARY_RELEASE
+    FASTCDR_LIBRARY FASTRTPS_LIBRARY FASTRTPS_LIBRARIES FASTRTPS_INCLUDE_DIR FASTRTPS_ROOT_DIR
+    FASTRTPS_LIBRARY_DIR)
+else()
+  message(STATUS "ERROR: Could not find fastrtps")
+endif()

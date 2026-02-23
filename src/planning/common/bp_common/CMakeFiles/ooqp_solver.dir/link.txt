@@ -1,0 +1,2 @@
+ccache /usr/bin/ar qc libooqp_solver.a CMakeFiles/ooqp_solver.dir/solver/ooqp_interface.cc.o CMakeFiles/ooqp_solver.dir/solver/qp_solver.cc.o
+ccache /usr/bin/ranlib libooqp_solver.a

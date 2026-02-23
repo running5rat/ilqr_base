@@ -1,0 +1,26 @@
+{
+    "protocol_version": "v0.2.0",
+    "content": {
+        "name": "build_tools",
+        "version": "v0.4.1-b0",
+        "arch": "noarch",
+        "type": "binary",
+        "id": 11471,
+        "create_time": "2024-11-26 19:35:39",
+        "size": "0.0MB",
+        "auth": "internal",
+        "endpoint": "https://aoss.cn-sh-01.sensecoreapi-oss.cn",
+        "platform": "common",
+        "bucket": "hx-artifacts",
+        "source_type": "personal",
+        "repo": "http://10.10.88.24/TLCN/build_tools.git",
+        "commit_id": "bb039aa",
+        "url": null,
+        "dependency": "[]",
+        "deleted": false,
+        "format": ".tar.gz",
+        "hash": "a116370441d0c6a441ed739f31544040",
+        "file_name": "build_tools_v0.4.1-b0_noarch_20241126193539.tar.gz",
+        "storage_path": "binary/202411/build_tools/build_tools_v0.4.1-b0_noarch_20241126193539.tar.gz"
+    }
+}

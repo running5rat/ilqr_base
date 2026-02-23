@@ -1,0 +1,11 @@
+module_config {
+    module_library : "/project/hnoa/lxl_ws/.deps/lib/libSLTPlan.so"
+    timer_components {
+        class_name : "SLTPlanTestComponent"
+        config {
+            config_file_path:  "../conf/slt_plan.pb.txt"
+            name : "timer_component_sltplan"
+            interval: 100
+        }
+    }
+}

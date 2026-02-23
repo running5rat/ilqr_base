@@ -1,0 +1,1 @@
+ccache /usr/bin/c++  -std=c++14 -Wall -Wextra -g -fPIC -fno-omit-frame-pointer  -O3 -DNDEBUG CMakeFiles/hdair_labeling_transformer.dir/hdair_labeling_transformer.cpp.o -o hdair_labeling_transformer   -L/opt/gaea/deps/lib  -L/usr/local/cuda/lib64  -Wl,-rpath,/opt/gaea/deps/lib:/usr/local/cuda/lib64 /opt/gaea/deps/lib/libyaml-cpp.so.0.6.3 
